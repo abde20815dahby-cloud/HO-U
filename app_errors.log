@@ -1,0 +1,17 @@
+2026-05-15 00:29:11,253 - ERROR - schema_gnss_merchich_vip_fix: code=2: cannot remove file 'C:/Users/Admin/Downloads/FFFFFFFFFFFFFF_GNSS_VIP_PRO_TIMES_FULL.pdf': Permission denied
+Traceback (most recent call last):
+  File "c:\Users\Admin\Desktop\A\app\tools\schema_pdf.py", line 189, in schema_gnss_merchich_vip_fix
+    out_doc.save(output_pdf)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 6531, in save
+    mupdf.pdf_save_document(pdf, filename, opts)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\mupdf.py", line 57790, in pdf_save_document
+    return _mupdf.pdf_save_document(doc, filename, opts)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pymupdf.mupdf.FzErrorSystem: code=2: cannot remove file 'C:/Users/Admin/Downloads/FFFFFFFFFFFFFF_GNSS_VIP_PRO_TIMES_FULL.pdf': Permission denied
+2026-05-15 00:34:06,516 - ERROR - Schéma du réseau (standalone): Page.insert_font() got an unexpected keyword argument 'basefont'
+Traceback (most recent call last):
+  File "c:\Users\Admin\Desktop\A\app\gui\wizard_app.py", line 1737, in execute_pdf_generation_thread
+    process_gnss_schema_vip(schema_img_path, schema_out)
+  File "c:\Users\Admin\Desktop\A\app\tools\schema_pdf.py", line 29, in process_gnss_schema_vip
+    out_page.insert_font(fontname="tiro", basefont="times-roman")
+TypeError: Page.insert_font() got an unexpected keyword argument 'basefont'
